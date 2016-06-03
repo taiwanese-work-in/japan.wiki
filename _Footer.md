@@ -1,3 +1,2 @@
-<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="創用 CC 授權條款" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a> 本著作係採用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">創用 CC 姓名標示 4.0 國際 授權條款</a>授權。
-
-參與本 Wiki 的編修，即表示同意將您的修訂以上述條款授權予他人散佈、改作。
+* <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="創用 CC 授權條款" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/80x15.png" /></a> 本著作係採用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">創用 CC 姓名標示 4.0 國際 授權條款</a>授權。使用本 Wiki，即表示同意上述授權條款。在標示來源的前提下，您可以散佈、改作本 Wiki 的內容。
+* 如果希望加入編輯，請在 [issues](https://github.com/taiwanese-work-in/japan/issues) 寫自我介紹公開信。
