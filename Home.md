@@ -57,5 +57,5 @@
 
 * PTT [Japan_Living 看板](https://www.ptt.cc/bbs/Japan_Living/index.html)
 * PTT [JapanStudy 看板](https://www.ptt.cc/bbs/JapanStudy/index.html)
-* Reddit [Expats in Japan](https://www.reddit.com/r/japanlife/)
+* Reddit [/r/japanlife](https://www.reddit.com/r/japanlife/)
 * [GaijinPot Forum](https://forum.gaijinpot.com/)
