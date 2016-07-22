@@ -1,0 +1,14 @@
+## 用途
+
+剛抵達日本的時候，你應該會需要用手機上網。但如果你事先把手機門號改成預付卡的話，該門號不一定可以開啟國際漫遊（例如中華電信如意卡就不行）。
+
+為了確保上網，可以事先在台灣買好日本旅遊用的 SIM 卡。大部分不需要還卡，可以撐到辦好日本手機門號為止。如果不嫌麻煩，也可以在日本的機場購買上網 SIM 卡。
+
+## SIM 卡販售網站
+
+舉隅，排序不分優劣。想找更多可以搜尋「日本 SIM」。
+
+* [EZ Nippon日本通](http://www.eznippon.com/front/bin/home.phtml)
+* [J Walker SIM（角川）](http://www.jwalker.jp/tw/products.html#J_Walker_SIM)
+* [STUDIO A](http://shop.studioa.com.tw/V2/Official/SalePageCategory/73216?o=c&m=s&shopId=780)
+* [YOKOSOSIM 日本上網卡](http://tw.yokososim.com/Prod.aspx?id=246)
