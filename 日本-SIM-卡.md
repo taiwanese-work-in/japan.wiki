@@ -6,9 +6,15 @@
 
 ## SIM 卡販售網站
 
-舉隅，排序不分優劣。想找更多可以搜尋「日本 SIM」。
+舉隅，排序不分優劣。想找更多可以搜尋「日本 SIM」或「Japan Prepaid SIM」。
+
+在台灣領取：
 
 * [EZ Nippon日本通](http://www.eznippon.com/front/bin/home.phtml)
 * [J Walker SIM（角川）](http://www.jwalker.jp/tw/products.html#J_Walker_SIM)
 * [STUDIO A](http://shop.studioa.com.tw/V2/Official/SalePageCategory/73216?o=c&m=s&shopId=780)
 * [YOKOSOSIM 日本上網卡](http://tw.yokososim.com/Prod.aspx?id=246)
+
+在日本取件：
+
+* [Japan Prepaid SIM - eConnect Japan](https://www.econnectjapan.com/products/sim/) - 可以儲值，機場郵局或飯店取件，有 App 可以監控流量
