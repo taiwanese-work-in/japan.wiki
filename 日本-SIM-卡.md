@@ -17,4 +17,4 @@
 
 在日本取件：
 
-* [Japan Prepaid SIM - eConnect Japan](https://www.econnectjapan.com/products/sim/) - 可以儲值，機場郵局或飯店取件，有 App 可以監控流量
+* [eConnect Japan](https://www.econnectjapan.com/products/sim/) - 可以儲值，機場郵局或飯店取件，有 App 可以監控流量
