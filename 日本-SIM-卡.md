@@ -10,10 +10,12 @@
 
 在台灣領取：
 
+* [Wi-Ho SIM](http://www.wihoshop.com.tw/categories/sim-card-list)
 * [EZ Nippon日本通](http://www.eznippon.com/front/bin/home.phtml)
 * [J Walker SIM（角川）](http://www.jwalker.jp/tw/products.html#J_Walker_SIM)
 * [STUDIO A](http://shop.studioa.com.tw/V2/Official/SalePageCategory/73216?o=c&m=s&shopId=780)
 * [YOKOSOSIM 日本上網卡](http://tw.yokososim.com/Prod.aspx?id=246)
+* [CoFix](http://www.cofix.com.tw/) - IIJmio 的台灣代理商，有販賣可以上網儲值的 IIJmio SIM 卡
 
 在日本取件：
 
