@@ -24,9 +24,11 @@
 
 * 租屋退租 - 考慮到簽證申請時間很長，可以提早一個月告知、處分家當，搬回老家
 * [[信用卡與銀行帳戶|處分台灣的帳戶]] 以及如何把台灣的錢弄去日本
-* [健保](https://github.com/taiwanese-work-in/foreign-country/wiki/%E5%81%A5%E4%BF%9D)
+* [健保、國民年金、所得稅](https://github.com/taiwanese-work-in/foreign-country/wiki/%E5%81%A5%E4%BF%9D%E3%80%81%E5%9C%8B%E6%B0%91%E5%B9%B4%E9%87%91%E8%88%87%E6%89%80%E5%BE%97%E7%A8%85)
 * [保留台灣的手機門號](https://github.com/taiwanese-work-in/foreign-country/wiki/%E4%BF%9D%E7%95%99%E5%8F%B0%E7%81%A3%E7%9A%84%E6%89%8B%E6%A9%9F%E9%96%80%E8%99%9F)
 * [台胞證](https://github.com/taiwanese-work-in/foreign-country/wiki/%E5%85%A5%E5%A2%83%E4%B8%AD%E5%9C%8B)
+
+更多請參考共同 Wiki 的 [離開台灣前的準備](https://github.com/taiwanese-work-in/foreign-country/wiki#%E9%9B%A2%E9%96%8B%E5%8F%B0%E7%81%A3%E7%9A%84%E6%BA%96%E5%82%99)
 
 ## 搬家
 
