@@ -91,7 +91,8 @@
 
 ## 暫時離境
 
-* [[再入国許可]]
+* [[再入国許可]] - 必須申請，入管局才會允許你用同一個簽證回國
+* [入境第三方國家觀光](https://github.com/taiwanese-work-in/foreign-country/wiki/%E5%85%A5%E5%A2%83%E7%AC%AC%E4%B8%89%E6%96%B9%E5%9C%8B%E5%AE%B6%E8%A7%80%E5%85%89) - 到其他國家的簽證
 
 ## 交朋友
 
