@@ -22,3 +22,4 @@ _註：本文主要說明初抵日本時的上網 SIM 卡。取得在留卡和�
 在日本取件：
 
 * [eConnect Japan](https://www.econnectjapan.com/products/sim/) - 可以儲值，機場郵局或飯店取件，有 App 可以監控流量
+* [NTT Docomo Japan Welcome SIM](https://docomo.prepaid-sim.jp/lp/index.html) - 使用期限為15天，期限內可加值，可在機場取件
