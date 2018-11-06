@@ -119,8 +119,9 @@
 * [[語言交換社群]]
 * [[出去玩的社群]]
 * [[在日台灣人簽到區]]
+* [Work Life In Japan](http://worklifeinjapan.net)
 
-## 各種在日生活討論區
+## 各種在日生活討論區（資源）
 
 * PTT [Japan_Living 看板](https://www.ptt.cc/bbs/Japan_Living/index.html)
 * PTT [JapanStudy 看板](https://www.ptt.cc/bbs/JapanStudy/index.html)
