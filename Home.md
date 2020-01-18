@@ -105,7 +105,10 @@
 
 ## 暫時出國
 
-* [[再入国許可]] - 必須申請，入管局才會允許你用同一個簽證回國
+包含海外旅遊，短暫返台返鄉，只要是出境都算。
+相關法規可參考 [連結](http://www.immi-moj.go.jp/chinese/tetuduki/zairyuu/sainyukoku.html)
+
+* [[再入国許可]] - 證照查驗處的地方（immigration）放有填寫單，填寫完畢交給對應窗口。再次入境時也是走「再入國」窗口，速度比較快。
 * [入境第三方國家觀光](https://github.com/taiwanese-work-in/foreign-country/wiki/%E5%85%A5%E5%A2%83%E7%AC%AC%E4%B8%89%E6%96%B9%E5%9C%8B%E5%AE%B6%E8%A7%80%E5%85%89) - 到其他國家的簽證
 
 去機場的方法
